@@ -16,6 +16,7 @@ Items are not currently balanced and will be OP. If you play MC more seriously a
 + Added Hardlight tools that can be crafted with two new ingredients coupled with diamond tools. They have 2/3rds the durability of Diamond tools but are lighter and faster.
 + Added the Luxen Reconstructor, which uses energy to repair Hardlight tools and items.
 + Added missing recipe for the Lumo Wand
++ Added hardlight armor variants.
 * Conduits no longer block skylight (unless they are waterlogged).
 * Fixed a mistake that could cause Light Capacitors to crash the game when attempting to rebuild the connection cache.
 * All glass-based blocks no longer use the sound dedicated for hardlight glass.
